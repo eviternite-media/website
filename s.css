@@ -187,7 +187,32 @@ fieldset{border:0;padding:0;margin:0;min-width:0}legend{padding:0;font-weight:60
 @media(max-width:760px),(max-aspect-ratio:4/5){.hero h1{font-size:clamp(30px,8.4vw,72px)}
 .co{--r:1.3}.au{left:-5%;top:0;width:72%}.ds{left:37%;top:17%;width:66%}.be{left:-3%;top:35%;width:74%}.ar{left:50%;top:54%;width:53%}.s .po{left:-7%;top:68%;width:72%;height:36%}
 .lo{grid-template-columns:1fr 1fr;gap:8px}.lo a{flex-direction:row;min-height:0;height:clamp(58px,8svh,96px);padding:0 10px;gap:10px;text-align:left;justify-content:flex-start;align-items:center}.lg{height:auto;width:40%}.lg img{width:100%}.lg.aris img{width:auto;height:46px;margin:auto}.lo small{font-size:13px}}
-.tr nav,.tr .g{background:none}.hm img{transform-origin:50% 100%}
+.tr nav{background:none}.hm img{transform-origin:50% 100%}
 @media(min-width:761px) and (min-aspect-ratio:4/5){.ct{max-width:1640px;min-height:min(66svh,860px)}.ct form label:has(textarea){flex:1;max-height:340px}.ct form textarea{flex:1;height:auto;min-height:84px}.ct form{justify-content:center}.cs{font-size:clamp(17px,1.25vw,23px)}.cl h2{font-size:clamp(44px,min(4.9vw,8.6svh),96px)!important}}
 @media(max-aspect-ratio:4/5) and (min-width:761px){.co{--w:min(86vw,calc((100svh - 440px)/var(--r)));top:80px}}
 @media(max-width:760px){.rw{position:relative}.cl .cv{position:absolute;right:0;bottom:0}}
+/* work: six equal rectangles */
+.s{display:flex;flex-direction:column;gap:clamp(12px,2.2svh,28px);padding:clamp(66px,8.4svh,108px) var(--x) clamp(104px,12.4svh,136px)}
+.s h2{font-size:clamp(30px,min(3.4vw,5.6svh),64px);line-height:1.03}
+.gd{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(12px,1.3vw,24px)}
+.ti{background:#fff;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0;min-height:0}
+.pw{flex:1;min-height:0;display:block;overflow:hidden;position:relative}.s .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;filter:none;transition:scale .5s cubic-bezier(.2,.8,.2,1)}
+.ti:nth-child(n+5) .ph{object-position:50% 50%}a.pw:hover .ph{scale:1.03}
+.cap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:clamp(58px,8svh,92px);padding:0 clamp(14px,1.3vw,24px)}
+.s .cap .lg{display:block;height:clamp(28px,4svh,44px);width:auto;max-width:46%;object-fit:contain;object-position:0 50%;filter:none}.s .cap .aris{height:clamp(44px,6.2svh,70px);border-radius:8px}
+.cap p{font-size:clamp(15px,1.05vw,19px);line-height:1.25;text-align:right}.cap button{display:block;margin-left:auto;padding:3px 0 0;font-weight:600;color:var(--deep);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px),(max-aspect-ratio:4/5){.s{padding:66px 14px 50px;gap:12px}.s h2{font-size:clamp(23px,6.6vw,52px)}.gd{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));gap:10px}.ti{border-radius:14px}
+.cap{height:auto;min-height:62px;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;padding:8px 10px}.s .cap .lg{height:24px;max-width:88%}.s .cap .aris{height:34px;border-radius:6px}.cap p{font-size:13px;line-height:1.2;text-align:left}.cap button{display:inline;margin:0 0 0 6px;padding:0}}
+@media(max-width:760px){.cap{height:76px}}
+@media(max-height:700px) and (min-width:761px){.s{padding-top:62px;padding-bottom:98px;gap:8px}.cap{height:50px}.s h2{font-size:28px}.s .cap .aris{height:40px}}
+/* the work page slides over the first screen */
+#track{height:auto}#work{position:relative;inset:auto;z-index:7;visibility:visible;pointer-events:auto;height:100svh;min-height:560px;align-items:stretch;justify-content:flex-start;background:var(--bg);border-radius:28px 28px 0 0}
+#work>h2{font-size:clamp(30px,min(3.4vw,5.6svh),64px)}
+.s .ph{object-position:0 0}.ti:nth-child(5) .ph{object-position:50% 50%}.ti:nth-child(6) .ph{object-position:0 50%}
+nav{transition:none}
+@media(max-width:760px),(max-aspect-ratio:4/5){#work>h2{font-size:clamp(23px,6.6vw,52px)}.cap button{display:block;margin:2px 0 0}}
+@media(max-width:760px){.cap{height:84px}#work{min-height:640px}}
+@media(max-height:700px) and (min-width:761px){#work>h2{font-size:28px}}
+@keyframes rise{from{transform:translateY(80px)}}
+#work{padding-top:clamp(90px,8.8svh,112px);min-height:700px}
+@media(max-width:760px),(max-aspect-ratio:4/5){#work{padding-top:84px;min-height:680px}}
