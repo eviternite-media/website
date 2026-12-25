@@ -89,7 +89,7 @@ form{background:#fff;color:#0b0708;border-radius:20px;padding:clamp(20px,2.2vw,4
 :root{--pad:clamp(12px,2.2svh,22px);--tb:calc(84px + var(--pad))}
 #track{height:calc(100svh + 200vh)}.h1{font:900 clamp(38px,min(5vw,9.4svh),92px)/.9 "Big Shoulders",Impact,sans-serif;text-transform:uppercase;letter-spacing:-.005em}
 .hero{position:absolute;inset:0 0 var(--tb);z-index:6;overflow:hidden;pointer-events:none}.hc{position:absolute;inset:0;background:#ffc21a;color:#0b0708;overflow:hidden}
-.hm{position:absolute;inset:0;will-change:transform}.hm img{position:absolute;left:50%;bottom:0;height:min(calc(100% - 118px),58vw);width:auto;max-width:none;transform:translateX(-50%)}
+.hm{position:absolute;inset:0;will-change:transform}.hm img{position:absolute;left:50%;bottom:0;height:min(calc(100% - 118px),47.5vw);width:auto;max-width:none;transform:translateX(-50%)}
 .ht,.hn{position:absolute;bottom:clamp(18px,3.4svh,36px);color:#0b0708}.ht{left:var(--x)}.hero h1{font-size:clamp(38px,min(5.2vw,9.8svh),100px)}
 .hn{right:var(--x);width:max-content;max-width:23vw;display:grid;gap:4px}.hn b{font-weight:700;font-size:clamp(20px,1.7vw,28px)}.hn a{pointer-events:auto;margin-top:12px;background:#0b0708;color:#fff;font-weight:650;font-size:18px;min-height:56px;padding:0 30px;border-radius:14px;display:grid;place-items:center;transition:background .25s}.hn a:hover{background:var(--red)}
 nav{transition:color .25s}.hy nav{background:none;color:#0b0708}.hy nav a:hover{color:var(--red)}.hs .g{background:none}.l,.r{transition:opacity .3s}.hy .l,.hy .r{opacity:0}
@@ -98,3 +98,4 @@ nav{transition:color .25s}.hy nav{background:none;color:#0b0708}.hy nav a:hover{
 .ht,.hn{color:#fff;bottom:auto;top:calc(100% + 18px)}.hero h1{font-size:min(9.6vw,76px)}.hn{max-width:46vw;justify-items:end;text-align:right}.hn span{display:none}.hn a{background:#ffc21a;color:#0b0708;margin-top:8px;padding:0 22px}.hn a:hover{background:#fff}}
 .hc{color:#fff}.hm img{bottom:-2.4%}
 @media(max-width:760px),(max-aspect-ratio:4/5){.hm img{bottom:0}}
+@media(min-width:761px) and (min-aspect-ratio:4/5){.hm img{left:51.6%}.hn{max-width:17vw}.hn a{padding:0 18px}}
