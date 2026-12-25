@@ -99,3 +99,34 @@ nav{transition:color .25s}.hy nav{background:none;color:#0b0708}.hy nav a:hover{
 .hc{color:#fff}.hm img{bottom:-2.4%}
 @media(max-width:760px),(max-aspect-ratio:4/5){.hm img{bottom:0}}
 @media(min-width:761px) and (min-aspect-ratio:4/5){.hm img{left:51.6%}.hn{max-width:17vw}.hn a{padding:0 18px}}
+/* sea blue, sand, white, a little black */
+:root{color-scheme:only light;--bg:#eddfc6;--ink:#0d1214;--sea:#1b7d9c;--deep:#115e77;--pale:#f8f1e4;--red:var(--sea)}
+body,dialog{color:var(--ink)}
+:focus-visible{outline-color:var(--deep)}
+nav{background:linear-gradient(var(--bg) 60%,#eddfc600)}
+nav :is(a,button):hover,.cv:hover{color:var(--deep)}
+.w{color:var(--sea)}.hc,.hc .w{color:#fff}
+.s img{filter:drop-shadow(0 3svh 3.5svh #3a2a1040)}
+.g{background:linear-gradient(#eddfc600,var(--bg) 34px)}
+.g .bar{background:#0d121426}.g .bar i{background:var(--sea)}
+.op{background:var(--pale)}.op:hover{background:#fff}
+.op[aria-pressed=true]{background:var(--sea);color:#fff}
+.sm,form{color:var(--ink)}
+.note{color:#54493a}
+.go{background:var(--ink)}.go:hover{background:var(--deep)}
+#np{border-color:#0d121459}#np:hover{border-color:var(--ink)}
+#np[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+.ct{background:var(--sea);color:#fff}
+.ct .cv:hover{color:var(--bg)}
+.em span{background:var(--bg);color:var(--ink)}.em:hover span{background:#fff;color:var(--ink)}
+form :is(input,textarea){color:var(--ink);background:#f5eee1;border-color:#f5eee1}
+form :is(input,textarea):focus{border-color:var(--sea)}
+::placeholder{color:#6b6050}form p{color:#5d5344}
+.hc{background:var(--sea)}
+.ht,.hn{color:#fff}
+.hn a{background:var(--bg);color:var(--ink)}.hn a:hover{background:#fff}
+.hy nav{background:none;color:#fff}.hy nav a:hover{color:var(--bg)}
+@media(max-width:760px),(max-aspect-ratio:4/5){.g{background:linear-gradient(#eddfc600,var(--bg) 24px)}.ht,.hn{color:var(--ink)}.hn a{background:var(--ink);color:#fff}.hn a:hover{background:var(--deep)}}
+@media(min-width:761px) and (min-aspect-ratio:4/5){.hero h1{font-size:clamp(38px,min(5.6vw,10svh),108px)}}
+@media(min-width:761px) and (min-aspect-ratio:19/10){.w{scale:1 .82;transform-origin:50% 0}.hero h1{font-size:clamp(34px,8svh,90px)}}
+@media(min-width:761px) and (min-aspect-ratio:17/10) and (max-height:700px){.hn span{display:none}.hn a{min-height:48px;margin-top:6px}.w{scale:1 .72;transform-origin:50% 0}.hero h1{font-size:clamp(30px,7.4svh,60px)}}
