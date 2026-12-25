@@ -81,3 +81,7 @@ form{background:#fff;color:#0b0708;border-radius:20px;padding:clamp(20px,2.2vw,4
 @media(max-width:760px),(max-aspect-ratio:4/5){#contact{padding:76px 12px 60px}.ct{flex:none;padding:16px;gap:18px;border-radius:22px}.cl{padding:8px 6px 0;gap:8px}.cl h2{font-size:20.5vw;margin-bottom:10px}form{padding:18px;gap:14px;border-radius:16px}form textarea{height:92px}.hr h3{font-size:22px}}
 @media(min-width:761px) and (min-aspect-ratio:4/5){.s:nth-of-type(5)>a{margin-left:9vw}}
 @media(max-height:760px) and (min-width:761px){#contact{padding-top:70px;padding-bottom:98px}.ct{padding:16px 16px 16px 24px}form{padding:16px 24px;gap:9px}form textarea{height:64px;padding:10px 14px}form input{padding:10px 14px}#contact .go{min-height:50px}}
+.cl h2{line-height:1.02;margin-top:-.04em}.ct form{align-content:stretch;grid-template-rows:auto auto minmax(0,1fr) auto auto}.ct form label:has(textarea){grid-template-rows:auto minmax(92px,1fr)}.ct form textarea{height:100%}
+@media(min-width:1101px) and (min-height:800px){.li b{font-size:clamp(18px,2.3svh,24px)}.li ul{font-size:clamp(16px,1.95svh,20px);gap:clamp(7px,1.3svh,15px)}.li li::before{top:.2em}}
+@media(min-width:761px) and (min-aspect-ratio:4/5){.cl h2{font-size:clamp(72px,min(11vw,21svh),230px)}}
+@media(max-width:760px){.cl h2{font-size:16vw;margin-bottom:4px}.cl .cv{margin:-45px 0 4px auto}.ct form label:has(textarea){grid-template-rows:auto 76px}.ct form textarea{min-height:0}#contact{padding-bottom:52px;padding-top:70px}form p{display:none}}
