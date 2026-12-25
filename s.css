@@ -216,3 +216,4 @@ nav{transition:none}
 @keyframes rise{from{transform:translateY(80px)}}
 #work{padding-top:clamp(90px,8.8svh,112px);min-height:700px}
 @media(max-width:760px),(max-aspect-ratio:4/5){#work{padding-top:84px;min-height:680px}}
+.rw{margin-top:auto}.cs{margin-bottom:28px}@media(max-width:760px),(max-aspect-ratio:4/5){.cs{margin-bottom:0}.rw{margin-top:18px}}
