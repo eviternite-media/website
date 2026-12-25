@@ -190,3 +190,4 @@ fieldset{border:0;padding:0;margin:0;min-width:0}legend{padding:0;font-weight:60
 .tr nav,.tr .g{background:none}.hm img{transform-origin:50% 100%}
 @media(min-width:761px) and (min-aspect-ratio:4/5){.ct{max-width:1640px;min-height:min(66svh,860px)}.ct form label:has(textarea){flex:1;max-height:340px}.ct form textarea{flex:1;height:auto;min-height:84px}.ct form{justify-content:center}.cs{font-size:clamp(17px,1.25vw,23px)}.cl h2{font-size:clamp(44px,min(4.9vw,8.6svh),96px)!important}}
 @media(max-aspect-ratio:4/5) and (min-width:761px){.co{--w:min(86vw,calc((100svh - 440px)/var(--r)));top:80px}}
+@media(max-width:760px){.rw{position:relative}.cl .cv{position:absolute;right:0;bottom:0}}
