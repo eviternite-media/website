@@ -1,5 +1,5 @@
 @font-face{font-family:Archivo;src:url(f/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{color-scheme:light;--ink:#0f1113;--g:#dfe2e4;--w:#fff;--x:max(5vw,18px)}
+:root{color-scheme:only light;--ink:#0f1113;--g:#dfe2e4;--w:#fff;--x:max(5vw,18px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--w);color:var(--ink);font:400 17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
