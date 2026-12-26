@@ -103,7 +103,7 @@ nav{transition:color .25s}.hy nav{background:none;color:#0b0708}.hy nav a:hover{
 :root{color-scheme:only light;--bg:#eddfc6;--ink:#0d1214;--sea:#1b7d9c;--deep:#115e77;--pale:#f8f1e4;--red:var(--sea)}
 body,dialog{color:var(--ink)}
 :focus-visible{outline-color:var(--deep)}
-nav{background:linear-gradient(var(--bg) 60%,#eddfc600)}
+nav{background:linear-gradient(var(--bg) calc(100% - 10px),#eddfc600)}
 nav :is(a,button):hover,.cv:hover{color:var(--deep)}
 .w{color:var(--sea)}.hc,.hc .w{color:#fff}
 .s img{filter:drop-shadow(0 3svh 3.5svh #3a2a1040)}
@@ -218,3 +218,5 @@ nav{transition:none}
 #work{padding-top:clamp(90px,8.8svh,112px);min-height:700px}
 @media(max-width:760px),(max-aspect-ratio:4/5){#work{padding-top:84px;min-height:680px}}
 .rw{margin-top:auto}.cs{margin-bottom:28px}@media(max-width:760px),(max-aspect-ratio:4/5){.cs{margin-bottom:0}.rw{margin-top:18px}}
+nav{padding-bottom:7px}@media(max-width:760px),(max-aspect-ratio:4/5){nav{padding-bottom:3px}}
+.sm .tt .n{white-space:normal}.tt .n i{white-space:nowrap}
